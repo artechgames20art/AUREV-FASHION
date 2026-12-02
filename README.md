@@ -61,6 +61,34 @@ keeping the shopper's receipt available in that browser. The local merged setup 
 remains the full Express/SQLite + admin deployment; when `AUREV_BACKEND` is set, the
 Next.js app uses that backend and its SQLite order database as before.
 
+### Full website + admin on one live link (recommended for admin)
+
+For the complete system — storefront, central SQLite orders and the admin panel on
+the **same domain** — deploy the repository root as one Node 22 web service on a
+platform such as Render or Railway:
+
+- **Root Directory:** `.` (repository root)
+- **Build Command:** `npm install && npm run build`
+- **Start Command:** `npm run start:full`
+- **Persistent disk/volume:** mount it at `/var/data`
+- **Environment:**
+  - `DATABASE_PATH=/var/data/aurev.db`
+  - `ADMIN_USER=admin`
+  - `ADMIN_PASS=<choose-a-strong-password>`
+  - `SESSION_SECRET=<long-random-secret>`
+
+The launcher in `deploy/start-all.js` runs Express and Next.js internally behind one
+public port, so the finished deployment is:
+
+- Store: `https://your-live-link/`
+- Admin: `https://your-live-link/admin`
+- API: `https://your-live-link/api`
+
+A ready-made Render blueprint is included in `render.yaml`; Railway settings are in
+`railway.json`. A persistent disk is essential: without it, hosted containers can be
+recreated and SQLite orders would be lost. Do not use the Vercel-only mode when the
+central admin database is required.
+
 ## Product Catalogue
 
 All **144 products** were extracted from the two supplied PDFs:

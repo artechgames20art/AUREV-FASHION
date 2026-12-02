@@ -35,8 +35,10 @@ module.exports = {
   root: path.join(__dirname, '..'),
   dataDir: path.join(__dirname, '..', 'data'),
   productsSeed: path.join(__dirname, '..', 'data', 'products.json'),
-  dbPath: path.join(__dirname, '..', 'data', 'aurev.db'),
-  uploadsDir: path.join(__dirname, '..', 'public', 'uploads'),
+  // On hosted platforms, point DATABASE_PATH at a persistent disk/volume
+  // (for example /var/data/aurev.db) so orders survive restarts/redeploys.
+  dbPath: process.env.DATABASE_PATH || path.join(__dirname, '..', 'data', 'aurev.db'),
+  uploadsDir: process.env.UPLOADS_DIR || path.join(__dirname, '..', 'public', 'uploads'),
 
   // WhatsApp order integration — official order number
   whatsapp: {

@@ -9,7 +9,9 @@
     "backend": "PORT=3001 node src/app.js",
     "frontend:install": "cd frontend && npm install",
     "frontend:build": "cd frontend && npm run build",
-    "frontend": "cd frontend && AUREV_BACKEND=http://127.0.0.1:3001 npm run start -- -p 3000 -H 0.0.0.0"
+    "frontend": "cd frontend && AUREV_BACKEND=http://127.0.1:3001 npm run start -- -p 3000 -H 0.0.0",
+    "build": "npm --prefix frontend install && npm --prefix frontend run build",
+    "start:full": "node deploy/start-all.js"
   },
   "repository": {
     "type": "git",
