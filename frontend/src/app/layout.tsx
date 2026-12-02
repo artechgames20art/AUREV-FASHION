@@ -5,6 +5,7 @@ import { CartProvider } from "@/lib/cart";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Toast from "@/components/Toast";
+import AdminAccess from "@/components/AdminAccess";
 
 export const metadata: Metadata = {
   title: {
@@ -34,6 +35,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <main className="relative z-10">{children}</main>
           <Footer />
           <Toast />
+          <AdminAccess />
         </CartProvider>
       </body>
     </html>
