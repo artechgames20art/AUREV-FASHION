@@ -6,21 +6,53 @@ extracted from the supplied PDF catalogues.
 
 **Tagline:** ONLY FOR MILLIONAIRES · *Style That Speaks Before You Do.*
 
+## Architecture
+
+This repository is a **merged** full-stack app:
+
+- **Frontend** — the user-supplied **Next.js 16** app (React 19, Tailwind 4) in the `frontend/`
+  directory. It is the storefront the visitor sees.
+- **Backend** — the **Express 5 + SQLite** app in `src/` (EJS admin views + JSON API).
+  It owns the database, products, orders, WhatsApp receipts and the admin panel.
+
+The Next.js frontend calls the Express backend over a JSON API. Next.js **rewrites**
+`/api/*` requests to the backend (default `http://127.0.0.1:3001`), while product images
+are served by Next.js from `frontend/public/images/`.
+
 ## Tech Stack
-- **Node.js + Express 5** — server
-- **Node.js built-in SQLite** (`node:sqlite`) — database (no native build required)
-- **EJS + express-ejs-layouts** — server-rendered views
-- **Vanilla JS** — client interactivity (cart, selectors, animations)
+
+- **Frontend:** Next.js 16, React 19, Tailwind CSS 4
+- **Backend:** Node.js + Express 5, EJS + express-ejs-layouts (admin)
+- **Database:** Node.js built-in SQLite (`node:sqlite`) — no native build required
 - Zero native dependencies — runs with `npm install` on Node 22+
 
 ## Quick Start
+
+The app runs as **two processes**: the backend (API + admin) and the frontend (storefront).
+
 ```bash
+# 1. Backend — API, admin, database (port 3001)
 npm install
-npm start          # serves on http://localhost:3000
+npm run backend
+
+# 2. Frontend — install, build, serve storefront (port 3000)
+cd frontend
+npm install
+npm run build
+AUREV_BACKEND=http://127.0.0.1:3001 npm run start -- -p 3000 -H 0.0.0.0
 ```
-The database is created and seeded automatically on first run from `data/products.json`.
+
+The storefront is at **http://localhost:3000**. The admin panel is at
+**http://localhost:3001/admin**.
+
+The SQLite database is created and seeded automatically on first backend run from
+`data/products.json`.
+
+> Root scripts also provided: `npm run frontend:install`, `npm run frontend:build`,
+> `npm run frontend`.
 
 ## Product Catalogue
+
 All **144 products** were extracted from the two supplied PDFs:
 - `8 Hoodies & Sweatshirt Catalog...pdf` — Round Neck Hoodies, Hooded Sweatshirt, Zip-up Hoodies, Trendy Sweatshirt
 - `9 Jacket Catalog...pdf` — Baseball Jacket, Sports Jacket, Technical Jacket, Windbreaker Jacket
@@ -29,44 +61,49 @@ All **144 products** were extracted from the two supplied PDFs:
 and contact pages). Only the product pages between them were used. Each product keeps its
 exact PDF name and its corresponding image.
 
-Categories derived from the actual catalogue:
-`Hoodies · Sweatshirts · Jackets · Varsity Jackets · Windbreaker Jackets`
+Collections align with the frontend nav:
+`Men · Women · Casual · Winter` (+ an `All Fashion` view). All images are clothing items
+only — no human figures.
 
 ## Features
+
 - **Hero section** recreated to the reference image: logo, MEN/WOMEN/CASUAL/WINTER/FASHION
   nav, search + hamburger, PREMIUM COLLECTION label, ONLY FOR MILLIONAIRES headline,
   supporting tagline, gold SHOP NOW button, Premium Quality / Fast Delivery / Modern Style
   indicators, WINTER COLLECTION badge, and an animated rotating hero product on a golden
   podium with orbital glow and floating motion.
-- **Homepage** — New Arrivals, Featured Collection, Men's, Winter, Hoodies, T-Shirts
-  (Sweatshirts), Jackets, Best Sellers, Explore All Products.
+- **Homepage** — category cards, Featured Collection, the full 144-product rack,
+  "How AUREV Ordering Works", brand promise.
 - **Product cards** — real image, exact name, category label, size/colour chips,
   Quick View, View Product, Add to Cart.
-- **Product detail pages** — gallery, name, description, colour & size selection,
-  quantity selector, Add to Cart, Apply for Purchase, related products, back-to-collection.
-- **Persistent cart** — survives navigation & refresh (server-side session), live item count
-  in the header, add/remove/update/clear, continue shopping, proceed to checkout.
-- **Checkout** — full name, mobile, WhatsApp, address, city, postal code, instructions,
-  COD / Advance Payment (configurable instructions), order review.
+- **Product detail pages** — image, name, description, colour & size selection,
+  quantity selector, Add to Cart, Apply for Purchase, related products.
+- **Persistent cart** — survives navigation & refresh (localStorage), live item count
+  in the header, add/remove/update/clear.
+- **Checkout** — full name, mobile, WhatsApp, address, city, notes, COD / Advance Payment
+  (configurable instructions), order review.
 - **Order receipt & WhatsApp** — unique order ID, professional receipt displayed on-site,
   complete order details prefilled and opened on WhatsApp at the official order number
   **+923706949224**. Orders are saved to the database regardless of the WhatsApp action,
   and status is clearly **Pending Confirmation** (WhatsApp opening ≠ order confirmed).
-- **Admin dashboard** (`/admin`) — add/edit/delete products & images, manage categories,
-  manage orders & status (Pending → Confirmed → Processing → Dispatched → Delivered →
-  Cancelled), manage payment & delivery settings, view receipts. Protected by authentication.
+- **Admin dashboard** (`/admin` on the backend port) — add/edit/delete products & images,
+  manage categories, manage orders & status (Pending → Confirmed → Processing → Dispatched →
+  Delivered → Cancelled), manage payment & delivery settings, view receipts. Protected by
+  authentication.
 - **All pages** — Home, Men, Women, Casual, Winter, Fashion, All Products, product details,
-  cart, checkout, order receipt, About, Contact, Privacy, Terms.
-- **Responsive** — desktop, laptop, tablet, Android, iPhone, with a dedicated mobile hero.
+  cart, checkout, order receipts, search, 404.
+- **Responsive** — desktop, laptop, tablet, Android, iPhone, with a dedicated mobile menu.
 - **No prices anywhere** — prices are left for the administrator to configure later.
 
 ## Admin
-- Login: `/admin/login`
+
+- Login: `http://localhost:3001/admin/login`
 - Default credentials (change via `.env`): **admin / aurev-admin-2026**
 - Set real credentials with `ADMIN_USER` / `ADMIN_PASS` in `.env` before deploying.
 
 ## Configuration Requirements (for the store owner)
-1. **Admin password** — set `ADMIN_USER` / `ADMIN_PASS` in `.env` (or via the admin panel).
+
+1. **Admin password** — set `ADMIN_USER` / `ADMIN_PASS` in `.env` before deploying.
 2. **Product prices** — none are displayed. Add prices per product in Admin → Products, or
    leave blank to keep them hidden.
 3. **Payment instructions** — COD and Advance Payment instructions/details are configurable
@@ -76,17 +113,29 @@ Categories derived from the actual catalogue:
 6. **WhatsApp number** — the official order number `+923706949224` is set in `src/config.js`.
 
 ## Project Structure
+
 ```
-src/
-  app.js            Express app, session, layout
-  config.js         Brand, paths, WhatsApp, admin config
-  db/index.js       SQLite schema, seeding, queries
-  orders.js         Order ID, receipt, WhatsApp link
-  routes/           shop, cart, checkout, admin
-views/              EJS layout, partials, pages, admin
-public/css/style.css   Black-and-gold design system
-public/js/          app.js (storefront), admin.js
+frontend/                 Next.js storefront (the visitor-facing UI)
+  src/app/                pages (home, collection, product, cart, checkout, orders, search)
+  src/components/         Hero, Navbar, ProductCard, ProductGrid, PurchasePanel, etc.
+  src/lib/                data.ts (API client), cart.tsx, receipt.ts, site.ts, types.ts
+  public/images/          hero/category art + 144 product images
+
+src/                      Express backend
+  app.js                  Express app, session, layout, /api mount
+  config.js               Brand, paths, WhatsApp, admin config
+  db/index.js             SQLite schema, seeding, queries
+  orders.js               Order ID, receipt, WhatsApp link
+  routes/
+    api.js                JSON API for the frontend (products, categories, orders, site)
+    shop.js               storefront routes (EJS)
+    cart.js, checkout.js  cart & checkout (EJS)
+    admin.js              admin panel (EJS, protected)
+
+views/                    EJS layout, partials, pages, admin
+public/css/style.css      Black-and-gold design system (backend admin)
+public/js/                app.js, admin.js
 data/
-  products.json     144 seeded products
-  images/           144 product images extracted from the PDFs
+  products.json           144 seeded products
+  images/                 144 product images extracted from the PDFs
 ```
