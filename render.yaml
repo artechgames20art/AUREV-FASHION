@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: aurev-fashion
+    env: node
+    plan: starter
+    rootDir: .
+    buildCommand: npm install && npm run build
+    startCommand: npm run start:full
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_PATH
+        value: /var/data/aurev.db
+      - key: ADMIN_USER
+        value: admin
+      - key: ADMIN_PASS
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+    disk:
+      name: aurev-data
+      mountPath: /var/data
+      sizeGB: 1

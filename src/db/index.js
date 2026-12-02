@@ -25,8 +25,11 @@ function initSchema() {
       name TEXT NOT NULL,
       base_name TEXT,
       category TEXT NOT NULL,
+      collection TEXT,
+      gender TEXT DEFAULT 'unisex',
       image TEXT NOT NULL,
       description TEXT DEFAULT '',
+      details TEXT DEFAULT '[]',
       sizes TEXT DEFAULT '[]',
       colors TEXT DEFAULT '[]',
       availability TEXT DEFAULT 'available',
@@ -80,26 +83,25 @@ function seedIfEmpty() {
 
   const products = JSON.parse(fs.readFileSync(config.productsSeed, 'utf8'));
   const insertProduct = db.prepare(`
-    INSERT INTO products (id, slug, name, base_name, category, image, description,
-      sizes, colors, availability, featured, price, catalog, page)
-    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+    INSERT INTO products (id, slug, name, base_name, category, collection, gender, image, description,
+      details, sizes, colors, availability, featured, price, catalog, page)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
   `);
   for (const p of products) {
     insertProduct.run(
-      p.id, p.slug, p.name, p.baseName, p.category, p.image, p.description || '',
-      JSON.stringify(p.sizes || []), JSON.stringify(p.colors || []),
+      p.id, p.slug, p.name, p.baseName, p.category || p.collection, p.collection, p.gender || 'unisex', p.image, p.description || '',
+      JSON.stringify(p.details || []), JSON.stringify(p.sizes || []), JSON.stringify(p.colors || []),
       p.availability || 'available', p.featured ? 1 : 0,
       p.price ?? null, p.catalog, p.page
     );
   }
 
-  // Default categories derived from the actual PDF products
+  // Categories align with the frontend nav: Men / Women / Casual / Winter
   const cats = [
-    { slug: 'hoodies', name: 'Hoodies', sort: 1 },
-    { slug: 'sweatshirts', name: 'Sweatshirts', sort: 2 },
-    { slug: 'jackets', name: 'Jackets', sort: 3 },
-    { slug: 'varsity-jackets', name: 'Varsity Jackets', sort: 4 },
-    { slug: 'windbreaker-jackets', name: 'Windbreaker Jackets', sort: 5 },
+    { slug: 'men', name: 'Men', sort: 1 },
+    { slug: 'women', name: 'Women', sort: 2 },
+    { slug: 'casual', name: 'Casual', sort: 3 },
+    { slug: 'winter', name: 'Winter', sort: 4 },
   ];
   const insCat = db.prepare('INSERT INTO categories (slug, name, description, sort_order) VALUES (?, ?, ?, ?)');
   for (const c of cats) insCat.run(c.slug, c.name, '', c.sort);
@@ -135,6 +137,7 @@ function rowToProduct(r) {
     ...r,
     sizes: JSON.parse(r.sizes || '[]'),
     colors: JSON.parse(r.colors || '[]'),
+    details: JSON.parse(r.details || '[]'),
     featured: !!r.featured,
     price: r.price == null ? null : r.price,
   };

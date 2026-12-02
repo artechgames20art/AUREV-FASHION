@@ -79,6 +79,8 @@ app.use('/', require('./routes/shop'));
 app.use('/cart', require('./routes/cart'));
 app.use('/checkout', require('./routes/checkout'));
 app.use('/admin', require('./routes/admin'));
+// JSON API for the Next.js frontend
+app.use('/api', require('./routes/api'));
 
 // 404
 app.use((req, res) => {

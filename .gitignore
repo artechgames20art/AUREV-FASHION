@@ -7,3 +7,9 @@ public/uploads/*
 *.log
 .DS_Store
 __pycache__/
+# Next.js frontend
+frontend/node_modules/
+frontend/.next/
+frontend/next-env.d.ts
+frontend/out/
+frontend/tsconfig.tsbuildinfo
