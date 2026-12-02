@@ -15,6 +15,7 @@ ENV NODE_ENV=production
 ENV PORT=8080
 ENV DATABASE_PATH=/var/data/aurev.db
 COPY --from=build /app ./
-VOLUME ["/var/data"]
+# NOTE: no VOLUME instruction here — Railway rejects it. Attach a Railway
+# Volume with mount path /var/data in the dashboard instead.
 EXPOSE 8080
 CMD ["node", "deploy/start-all.js"]
