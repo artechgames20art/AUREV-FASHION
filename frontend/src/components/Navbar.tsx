@@ -47,24 +47,28 @@ export function NavLinks({ onNavigate, className = "" }: { onNavigate?: () => vo
 export default function Navbar() {
   const pathname = usePathname();
   const isHome = pathname === "/";
-  const [scrolled, setScrolled] = useState(!isHome);
-  const [open, setOpen] = useState(false);
+  const [homeScrolled, setHomeScrolled] = useState(false);
+  const [menu, setMenu] = useState<{ pathname: string | null; open: boolean }>({
+    pathname,
+    open: false,
+  });
   const { count, ready } = useCart();
 
+  // The fixed header is always visible away from home; on home it appears
+  // after the hero. Deriving the route part avoids syncing state in an effect.
+  const scrolled = !isHome || homeScrolled;
+  // Closing the mobile menu on navigation is derived from the path stored
+  // with the menu state, so no route-change effect is needed either.
+  const open = menu.pathname === pathname && menu.open;
+  const setOpen = (value: boolean) => setMenu({ pathname, open: value });
+
   useEffect(() => {
-    if (!isHome) {
-      setScrolled(true);
-      return;
-    }
-    const onScroll = () => setScrolled(window.scrollY > 380);
+    if (!isHome) return;
+    const onScroll = () => setHomeScrolled(window.scrollY > 380);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, [isHome]);
-
-  useEffect(() => {
-    setOpen(false);
-  }, [pathname]);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -170,9 +174,9 @@ export default function Navbar() {
             >
               <SearchIcon className="h-4 w-4" /> Search
             </Link>
-            <a href="/#apply" onClick={() => setOpen(false)} className="btn-gold w-full">
+            <Link href="/#apply" onClick={() => setOpen(false)} className="btn-gold w-full">
               Apply for Purchase
-            </a>
+            </Link>
           </div>
           <div className="mt-auto flex items-center gap-2 text-xs text-muted">
             <WhatsAppIcon className="h-4 w-4 text-gold-300" />
