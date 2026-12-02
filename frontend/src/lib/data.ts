@@ -1,6 +1,17 @@
 // AUREV FASHION — data layer for the Next.js frontend
-// All data is served by the Express/SQLite backend via the JSON API (/api/*).
-// The Next.js rewrites proxy /api/* to the backend, so these are relative fetches.
+// Locally, data is served by the Express/SQLite backend via the JSON API.
+// On Vercel (where no separate Express process exists), the same catalogue is
+// bundled with the frontend and orders are kept in the shopper's browser, so
+// the public storefront remains fully usable from its permanent URL.
+import { cookies } from "next/headers";
+import { getLocalCategories, getLocalProduct, getLocalProducts, getLocalRelated } from "@/lib/catalog";
+import {
+  createStoredOrder,
+  decodeStoredOrder,
+  isOrderCookieName,
+  orderCookieName,
+  type StandaloneOrderInput,
+} from "@/lib/orderStore";
 import type { CartLineInput } from "@/lib/types";
 
 export type ProductColor = { name: string; hex: string };
@@ -51,11 +62,13 @@ export type OrderItem = {
 };
 
 // Server-side fetch needs an absolute URL (Node has no relative-URL base).
-// The backend address is configured via AUREV_BACKEND, defaulting to the
-// internal Express port. Rewrites handle the browser-facing path.
-const BACKEND = process.env.AUREV_BACKEND || "http://127.0.0.1:3001";
+// AUREV_BACKEND is set for the local merged setup. It is intentionally not
+// defaulted on Vercel: absence of the variable selects the bundled catalogue.
+const BACKEND = process.env.AUREV_BACKEND;
+const USE_BACKEND = Boolean(BACKEND);
 
 async function api<T>(path: string, init?: RequestInit): Promise<T> {
+  if (!BACKEND) throw new Error("Express backend is not configured.");
   const url = path.startsWith("http") ? path : `${BACKEND}${path}`;
   const res = await fetch(url, {
     ...init,
@@ -70,6 +83,7 @@ async function api<T>(path: string, init?: RequestInit): Promise<T> {
 }
 
 export async function getCategories(): Promise<Category[]> {
+  if (!USE_BACKEND) return getLocalCategories();
   try {
     const data = await api<{ categories: Category[] }>("/api/categories");
     return data.categories.map((c) => ({
@@ -92,6 +106,7 @@ export async function getProducts(opts?: {
   query?: string;
   limit?: number;
 }): Promise<ProductWithCategory[]> {
+  if (!USE_BACKEND) return getLocalProducts(opts);
   try {
     const params = new URLSearchParams();
     const slug = opts?.categorySlug && opts.categorySlug !== "all" ? opts.categorySlug : undefined;
@@ -113,6 +128,7 @@ export async function getProducts(opts?: {
 }
 
 export async function getProduct(slug: string): Promise<ProductWithCategory | null> {
+  if (!USE_BACKEND) return getLocalProduct(slug);
   try {
     const data = await api<{ product: ProductWithCategory }>(`/api/products/${slug}`);
     return data.product ?? null;
@@ -123,6 +139,7 @@ export async function getProduct(slug: string): Promise<ProductWithCategory | nu
 }
 
 export async function getRelated(product: ProductWithCategory, limit = 4): Promise<ProductWithCategory[]> {
+  if (!USE_BACKEND) return getLocalRelated(product, limit);
   try {
     const slug = product.collection || product.category?.slug;
     if (!slug) return [];
@@ -150,6 +167,10 @@ export type NewOrderInput = {
 export async function createOrder(
   input: NewOrderInput,
 ): Promise<{ orderNumber: string; whatsapp: string; receipt: string } | null> {
+  if (!USE_BACKEND) {
+    const stored = createStoredOrder(input as StandaloneOrderInput);
+    return { orderNumber: stored.order.orderNumber, whatsapp: stored.whatsapp, receipt: stored.receipt };
+  }
   try {
     return await api<{ orderNumber: string; whatsapp: string; receipt: string }>("/api/orders", {
       method: "POST",
@@ -178,6 +199,10 @@ export async function createOrder(
 }
 
 export async function getOrderByNumber(orderNumber: string): Promise<{ order: Order; items: OrderItem[]; whatsapp: string; receipt: string } | null> {
+  if (!USE_BACKEND) {
+    const store = await cookies();
+    return decodeStoredOrder(store.get(orderCookieName(orderNumber))?.value);
+  }
   try {
     return await api(`/api/orders/${encodeURIComponent(orderNumber)}`);
   } catch (error) {
@@ -187,6 +212,16 @@ export async function getOrderByNumber(orderNumber: string): Promise<{ order: Or
 }
 
 export async function getRecentOrders(limit = 12): Promise<Order[]> {
+  if (!USE_BACKEND) {
+    const store = await cookies();
+    return store
+      .getAll()
+      .filter((cookie) => isOrderCookieName(cookie.name))
+      .map((cookie) => decodeStoredOrder(cookie.value)?.order)
+      .filter((order): order is Order => Boolean(order))
+      .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
+      .slice(0, limit);
+  }
   try {
     const data = await api<{ orders: Order[] }>(`/api/orders?limit=${limit}`);
     return data.orders;

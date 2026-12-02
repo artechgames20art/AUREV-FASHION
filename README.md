@@ -51,6 +51,16 @@ The SQLite database is created and seeded automatically on first backend run fro
 > Root scripts also provided: `npm run frontend:install`, `npm run frontend:build`,
 > `npm run frontend`.
 
+### Permanent Vercel storefront
+
+The public **AUREV** storefront is deployed on Vercel from the `frontend/` directory
+(Next.js framework, `npm install`, `npm run build`). `AUREV_BACKEND` is deliberately
+left unset there: the catalogue is bundled from `frontend/src/lib/products.json`, and
+the built-in order route generates the receipt and WhatsApp link immediately while
+keeping the shopper's receipt available in that browser. The local merged setup above
+remains the full Express/SQLite + admin deployment; when `AUREV_BACKEND` is set, the
+Next.js app uses that backend and its SQLite order database as before.
+
 ## Product Catalogue
 
 All **144 products** were extracted from the two supplied PDFs:

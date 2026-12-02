@@ -1,13 +1,14 @@
 import type { NextConfig } from "next";
 
-// The Express/SQLite backend (API + admin) runs on a separate port.
-// Next.js proxies /api/* requests to it so the frontend stays decoupled.
-// Images are served by Next.js from ./public directly.
-const BACKEND = process.env.AUREV_BACKEND || "http://127.0.0.1:3001";
+// Local merged setup: the Express/SQLite backend (API + admin) runs separately
+// and AUREV_BACKEND points to it. On Vercel the variable is absent, so the
+// frontend uses its bundled catalogue and built-in order receipt route.
+const BACKEND = process.env.AUREV_BACKEND;
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   async rewrites() {
+    if (!BACKEND) return [];
     return [{ source: "/api/:path*", destination: `${BACKEND}/api/:path*` }];
   },
 };
