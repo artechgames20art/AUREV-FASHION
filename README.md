@@ -89,6 +89,28 @@ A ready-made Render blueprint is included in `render.yaml`; Railway settings are
 recreated and SQLite orders would be lost. Do not use the Vercel-only mode when the
 central admin database is required.
 
+#### Best free option: Railway Free
+
+Railway's Free plan is the closest free fit for this project because it includes a
+small volume. Deploy one service from this repository (branch `main`, root directory
+`.`), then before sharing the link:
+
+1. Add a **Volume** mounted at `/var/data` (the free 0.5 GB volume is enough for the
+   SQLite order database).
+2. Add variables: `DATABASE_PATH=/var/data/aurev.db`, `ADMIN_USER=admin`,
+   `ADMIN_PASS=<your-own-strong-password>` and `SESSION_SECRET=<long-random-value>`.
+3. In **Networking**, generate the free `*.up.railway.app` domain.
+
+The storefront then has a small **Admin** side-button on every page. It opens a
+password popup and signs in to `/admin` on the same domain. Free services can sleep
+when idle, so the first visit after a quiet period may take a little longer, and the
+monthly free usage credit still applies.
+
+Render Free can also run the site and admin, but it cannot attach a persistent disk
+and its local filesystem is reset when the service spins down/restarts/redeploys, so
+SQLite orders can be lost there. Use the included `render.yaml` (paid persistent-disk
+setup) when the order history must be dependable.
+
 ## Product Catalogue
 
 All **144 products** were extracted from the two supplied PDFs:

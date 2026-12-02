@@ -9,7 +9,16 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   async rewrites() {
     if (!BACKEND) return [];
-    return [{ source: "/api/:path*", destination: `${BACKEND}/api/:path*` }];
+    return [
+      { source: "/api/:path*", destination: `${BACKEND}/api/:path*` },
+      // The small Admin side-button on the storefront posts to /admin/login.
+      // Proxy the protected EJS admin and its assets to the Express backend.
+      { source: "/admin", destination: `${BACKEND}/admin` },
+      { source: "/admin/:path*", destination: `${BACKEND}/admin/:path*` },
+      { source: "/css/:path*", destination: `${BACKEND}/css/:path*` },
+      { source: "/js/:path*", destination: `${BACKEND}/js/:path*` },
+      { source: "/uploads/:path*", destination: `${BACKEND}/uploads/:path*` },
+    ];
   },
 };
 
