@@ -1,0 +1,56 @@
+<h1>Settings</h1>
+<% if (flash) { %><div class="payment-instructions" style="margin-bottom:20px"><%= flash %></div><% } %>
+
+<form method="POST" action="/admin/settings">
+  <div class="admin-panel">
+    <h3>Payment Instructions</h3>
+    <div class="form-field full" style="margin-bottom:18px">
+      <label>Cash on Delivery (COD) Instructions</label>
+      <textarea name="payment_cod_instructions" rows="2" style="width:100%"><%= s.payment_cod_instructions || '' %></textarea>
+    </div>
+    <div class="form-field full" style="margin-bottom:18px">
+      <label>Advance Payment Instructions</label>
+      <textarea name="payment_advance_instructions" rows="2" style="width:100%"><%= s.payment_advance_instructions || '' %></textarea>
+    </div>
+    <div class="form-field full">
+      <label>Advance Payment Details</label>
+      <textarea name="payment_advance_details" rows="2" style="width:100%"><%= s.payment_advance_details || '' %></textarea>
+    </div>
+  </div>
+
+  <div class="admin-panel">
+    <h3>Delivery Settings</h3>
+    <div class="form-field full">
+      <label>Delivery Note</label>
+      <textarea name="delivery_note" rows="2" style="width:100%"><%= s.delivery_note || '' %></textarea>
+    </div>
+  </div>
+
+  <div class="admin-panel">
+    <h3>Default Product Options</h3>
+    <div class="form-grid">
+      <div class="form-field">
+        <label>Default Sizes (comma separated)</label>
+        <input type="text" name="default_sizes" style="width:100%" value="<%= s.default_sizes || '' %>" />
+      </div>
+      <div class="form-field">
+        <label>Default Colours (comma separated)</label>
+        <input type="text" name="default_colors" style="width:100%" value="<%= s.default_colors || '' %>" />
+      </div>
+    </div>
+  </div>
+
+  <div class="form-field full" style="display:flex;gap:12px">
+    <button type="submit" class="btn btn-solid">SAVE SETTINGS</button>
+  </div>
+</form>
+
+<div class="admin-panel" style="margin-top:24px">
+  <h3>WhatsApp Order Integration</h3>
+  <p style="color:var(--text-dim);font-size:14px;line-height:1.8">
+    Orders are submitted to the official WhatsApp order number:
+    <strong class="gold"><%= whatsappNumber %></strong>.
+    Order requests are stored securely in the database regardless of whether the WhatsApp action is completed.
+    The store confirms orders manually — WhatsApp is used for sending order details, not as the order database.
+  </p>
+</div>

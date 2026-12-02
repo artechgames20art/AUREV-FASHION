@@ -1,0 +1,81 @@
+<h1>Manage Products <span style="color:var(--text-mute);font-size:14px;font-family:var(--font-sans);letter-spacing:1px">(<%= products.length %> total)</span></h1>
+<% if (flash) { %><div class="payment-instructions" style="margin-bottom:20px"><%= flash %></div><% } %>
+
+<div class="admin-panel">
+  <h3 id="formTitle">Add New Product</h3>
+  <form method="POST" action="/admin/products/save" id="productForm" style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+    <input type="hidden" name="id" id="f_id" />
+    <div class="form-field full"><label>Product Name *</label><input type="text" name="name" id="f_name" required style="width:100%" /></div>
+    <div class="form-field"><label>Slug</label><input type="text" name="slug" id="f_slug" style="width:100%" placeholder="auto-generated" /></div>
+    <div class="form-field">
+      <label>Category</label>
+      <select name="category" id="f_category" style="width:100%">
+        <% categories.forEach(c => { %><option value="<%= c.name %>"><%= c.name %></option><% }) %>
+      </select>
+    </div>
+    <div class="form-field full"><label>Image URL</label><input type="text" name="image" id="f_image" style="width:100%" placeholder="/uploads/..." /></div>
+    <div class="form-field full">
+      <label>Upload Image</label>
+      <input type="file" id="f_file" accept="image/*" style="width:100%" />
+      <img id="f_preview" style="max-width:120px;margin-top:8px;display:none" />
+    </div>
+    <div class="form-field full"><label>Description</label><textarea name="description" id="f_desc" rows="2" style="width:100%"></textarea></div>
+    <div class="form-field">
+      <label>Sizes (comma separated)</label>
+      <input type="text" name="sizes" id="f_sizes" style="width:100%" placeholder="S, M, L, XL, XXL" />
+    </div>
+    <div class="form-field">
+      <label>Colours (comma separated)</label>
+      <input type="text" name="colors" id="f_colors" style="width:100%" placeholder="Black, Navy, Grey, Cream" />
+    </div>
+    <div class="form-field">
+      <label>Availability</label>
+      <select name="availability" id="f_avail" style="width:100%">
+        <option value="available">Available</option>
+        <option value="unavailable">Unavailable</option>
+      </select>
+    </div>
+    <div class="form-field">
+      <label>Price (optional)</label>
+      <input type="number" step="0.01" name="price" id="f_price" style="width:100%" placeholder="Leave blank to hide" />
+    </div>
+    <div class="form-field full">
+      <label style="display:flex;align-items:center;gap:10px;cursor:pointer">
+        <input type="checkbox" name="featured" id="f_featured" style="accent-color:var(--gold-1);width:auto" />
+        Featured product (shown on homepage hero &amp; featured section)
+      </label>
+    </div>
+    <div class="form-field full" style="display:flex;gap:12px;margin-top:8px">
+      <button type="submit" class="btn btn-solid">SAVE PRODUCT</button>
+      <button type="button" class="btn" id="resetForm">NEW PRODUCT</button>
+    </div>
+  </form>
+</div>
+
+<div class="admin-panel">
+  <h3>All Products</h3>
+  <table class="admin-table">
+    <thead><tr><th></th><th>Name</th><th>Category</th><th>Sizes</th><th>Status</th><th></th></tr></thead>
+    <tbody>
+      <% products.forEach(p => { %>
+        <tr>
+          <td style="width:40px"><img src="/<%= p.image %>" style="width:36px;height:36px;object-fit:contain;background:var(--black-3)" /></td>
+          <td><%= p.name %> <%= p.featured?'<span class="gold">★</span>':'' %></td>
+          <td><%= p.category %></td>
+          <td style="font-size:12px;color:var(--text-dim)"><%= (p.sizes||[]).length %> sizes</td>
+          <td><span class="badge-status <%= p.availability==='available'?'confirmed':'cancelled' %>"><%= p.availability %></span></td>
+          <td style="display:flex;gap:6px">
+            <button class="btn btn-sm edit-product" data-id="<%= p.id %>">Edit</button>
+            <form method="POST" action="/admin/products/delete" style="display:inline">
+              <input type="hidden" name="id" value="<%= p.id %>" />
+              <button class="btn btn-sm" style="color:#e05656;border-color:#e05656" onclick="return confirm('Delete this product?')">Delete</button>
+            </form>
+          </td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+</div>
+
+<script>window.__PRODUCTS__ = <%- JSON.stringify(products) %>;</script>
+<script src="/js/admin.js"></script>

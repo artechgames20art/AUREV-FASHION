@@ -1,0 +1,34 @@
+<header class="site-header" id="siteHeader">
+  <a href="/" class="brand-logo">
+    <span class="brand-mark">A</span>
+    <span class="brand-name">AUREV<span class="gold">FASHION</span></span>
+  </a>
+
+  <nav class="main-nav" id="mainNav">
+    <a href="/shop" data-nav="MEN">MEN</a>
+    <a href="/shop" data-nav="WOMEN">WOMEN</a>
+    <a href="/shop" data-nav="CASUAL">CASUAL</a>
+    <a href="/shop/windbreaker-jackets" data-nav="WINTER">WINTER</a>
+    <a href="/shop" data-nav="FASHION">FASHION</a>
+  </nav>
+
+  <div class="header-actions">
+    <button class="icon-btn" id="searchBtn" aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+    </button>
+    <a href="/cart" class="icon-btn" aria-label="Cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 4h2l2.4 12.2a2 2 0 0 0 2 1.8h8.2a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="9" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/></svg>
+      <span class="cart-badge" id="cartBadge"><%= cartCount %></span>
+    </a>
+    <button class="icon-btn hamburger" id="hamburger" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search products…" autocomplete="off" />
+    <button id="searchClose">&times;</button>
+  </div>
+</div>

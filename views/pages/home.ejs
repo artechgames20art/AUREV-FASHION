@@ -1,0 +1,124 @@
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-text">
+      <div class="hero-eyebrow"><span class="dot"></span>PREMIUM COLLECTION</div>
+      <h1>
+        <span class="gold-gradient">ONLY FOR</span>
+        <span class="line2 gold-gradient">MILLIONAIRES</span>
+      </h1>
+      <p class="hero-sub">Style That Speaks Before You Do.</p>
+      <div class="hero-cta">
+        <a href="/shop" class="btn btn-solid">SHOP NOW</a>
+      </div>
+      <div class="hero-features">
+        <div class="hero-feature">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2l2.4 5.2L20 8l-4 4 1 6-5-3-5 3 1-6-4-4 5.6-.8z"/></svg></span>
+          <span class="label">PREMIUM</span>
+          <span class="value">QUALITY</span>
+        </div>
+        <div class="hero-feature">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span>
+          <span class="label">FAST</span>
+          <span class="value">DELIVERY</span>
+        </div>
+        <div class="hero-feature">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 7v5l3 2"/></svg></span>
+          <span class="label">MODERN</span>
+          <span class="value">STYLE</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-product-wrap">
+      <div class="hero-podium"></div>
+      <div class="orbit"><span class="orbit-dot"></span></div>
+      <div class="hero-product-stage">
+        <div class="hero-product-frame"></div>
+        <% if (featured.length) { %>
+          <img src="/<%= featured[0].image %>" alt="<%= featured[0].name %>" id="heroProductImg" />
+        <% } else { %>
+          <img src="/data/images/hooded-sweatshirt-1.jpg" alt="Featured product" id="heroProductImg" />
+        <% } %>
+      </div>
+    </div>
+  </div>
+
+  <div class="winter-badge">
+    <div class="l1">EXCLUSIVE</div>
+    <div class="l2">WINTER COLLECTION</div>
+  </div>
+</section>
+
+<section class="section diagonal-bg">
+  <div class="section-head reveal">
+    <div class="section-eyebrow">NEW ARRIVALS</div>
+    <h2 class="section-title gold-gradient">The Latest Selection</h2>
+    <div class="section-rule"></div>
+  </div>
+  <div class="product-grid">
+    <% newArrivals.slice(0,8).forEach(p => { %>
+      <%- include('../partials/product-card', { product: p }) %>
+    <% }) %>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head reveal">
+    <div class="section-eyebrow">FEATURED COLLECTION</div>
+    <h2 class="section-title gold-gradient">Curated For You</h2>
+    <div class="section-rule"></div>
+  </div>
+  <div class="product-grid">
+    <% featured.slice(0,8).forEach(p => { %>
+      <%- include('../partials/product-card', { product: p }) %>
+    <% }) %>
+  </div>
+</section>
+
+<% sections.forEach(s => { %>
+  <section class="section diagonal-bg">
+    <div class="section-head reveal">
+      <div class="section-eyebrow"><%= s.title.toUpperCase() %></div>
+      <h2 class="section-title gold-gradient"><%= s.title %></h2>
+      <div class="section-rule"></div>
+    </div>
+    <div class="product-grid">
+      <% byCat(s.cat).forEach(p => { %>
+        <%- include('../partials/product-card', { product: p }) %>
+      <% }) %>
+    </div>
+    <div style="text-align:center;margin-top:50px" class="reveal">
+      <a href="/shop/<%= s.key %>" class="btn">EXPLORE ALL</a>
+    </div>
+  </section>
+<% }) %>
+
+<section class="section">
+  <div class="section-head reveal">
+    <div class="section-eyebrow">WINTER COLLECTION</div>
+    <h2 class="section-title gold-gradient">Winter Essentials</h2>
+    <div class="section-rule"></div>
+  </div>
+  <div class="product-grid">
+    <% winter.forEach(p => { %>
+      <%- include('../partials/product-card', { product: p }) %>
+    <% }) %>
+  </div>
+</section>
+
+<section class="section diagonal-bg">
+  <div class="section-head reveal">
+    <div class="section-eyebrow">BEST SELLERS</div>
+    <h2 class="section-title gold-gradient">Explore All Products</h2>
+    <div class="section-rule"></div>
+  </div>
+  <div class="product-grid">
+    <% newArrivals.slice(8,16).forEach(p => { %>
+      <%- include('../partials/product-card', { product: p }) %>
+    <% }) %>
+  </div>
+  <div style="text-align:center;margin-top:50px" class="reveal">
+    <a href="/shop" class="btn btn-solid">EXPLORE ALL PRODUCTS</a>
+  </div>
+</section>

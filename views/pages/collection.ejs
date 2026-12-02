@@ -1,0 +1,33 @@
+<section class="collection-banner diagonal-bg">
+  <div class="section-eyebrow gold">AUREV FASHION</div>
+  <h1 class="gold-gradient"><%= heading %></h1>
+  <div class="section-rule"></div>
+  <div class="count"><%= products.length %> product<%= products.length===1?'':'s' %></div>
+</section>
+
+<section class="section" style="padding-top:20px">
+  <% if (typeof isAll !== 'undefined' && isAll) { %>
+    <div class="filters">
+      <a href="/shop" class="filter-chip active">All</a>
+      <a href="/shop?category=Hoodies" class="filter-chip">Hoodies</a>
+      <a href="/shop?category=Sweatshirts" class="filter-chip">Sweatshirts</a>
+      <a href="/shop?category=Jackets" class="filter-chip">Jackets</a>
+      <a href="/shop?category=Varsity%20Jackets" class="filter-chip">Varsity Jackets</a>
+      <a href="/shop?category=Windbreaker%20Jackets" class="filter-chip">Winter</a>
+    </div>
+  <% } %>
+
+  <% if (products.length === 0) { %>
+    <div style="text-align:center;padding:80px 20px">
+      <h2 class="serif gold-gradient" style="font-size:34px;margin-bottom:14px">No products found</h2>
+      <p style="color:var(--text-dim)">Try a different category or search term.</p>
+      <a href="/shop" class="btn" style="margin-top:24px">Browse All Products</a>
+    </div>
+  <% } else { %>
+    <div class="product-grid">
+      <% products.forEach(p => { %>
+        <%- include('../partials/product-card', { product: p }) %>
+      <% }) %>
+    </div>
+  <% } %>
+</section>

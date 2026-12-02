@@ -1,0 +1,41 @@
+<h1>Dashboard</h1>
+<% if (flash) { %><div class="payment-instructions" style="margin-bottom:20px"><%= flash %></div><% } %>
+
+<div class="stat-grid">
+  <div class="stat-card"><div class="v"><%= productCount %></div><div class="l">PRODUCTS</div></div>
+  <div class="stat-card"><div class="v"><%= orderCount %></div><div class="l">ORDERS</div></div>
+  <div class="stat-card"><div class="v"><%= pendingCount %></div><div class="l">PENDING</div></div>
+  <div class="stat-card"><div class="v"><%= categories.length %></div><div class="l">CATEGORIES</div></div>
+</div>
+
+<div class="admin-panel">
+  <h3>Recent Orders</h3>
+  <% if (recentOrders.length === 0) { %>
+    <p style="color:var(--text-dim)">No orders yet.</p>
+  <% } else { %>
+    <table class="admin-table">
+      <thead><tr><th>Order ID</th><th>Customer</th><th>Date</th><th>Status</th><th></th></tr></thead>
+      <tbody>
+        <% recentOrders.forEach(o => { %>
+          <tr>
+            <td class="gold"><%= o.order_id %></td>
+            <td><%= o.customer_name %></td>
+            <td><%= o.created_at %></td>
+            <td><span class="badge-status <%= o.status %>"><%= o.status %></span></td>
+            <td><a href="/admin/orders/<%= o.order_id %>" class="btn btn-sm">View</a></td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  <% } %>
+</div>
+
+<div class="admin-panel">
+  <h3>Quick Actions</h3>
+  <div style="display:flex;gap:12px;flex-wrap:wrap">
+    <a href="/admin/products" class="btn">Manage Products</a>
+    <a href="/admin/categories" class="btn">Manage Categories</a>
+    <a href="/admin/orders" class="btn">View Orders</a>
+    <a href="/admin/settings" class="btn">Settings</a>
+  </div>
+</div>

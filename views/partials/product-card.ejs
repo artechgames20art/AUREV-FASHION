@@ -1,0 +1,26 @@
+<article class="product-card reveal">
+  <div class="img-wrap">
+    <span class="cat-label"><%= product.category %></span>
+    <a href="/product/<%= product.slug %>">
+      <img src="/<%= product.image %>" alt="<%= product.name %>" loading="lazy" />
+    </a>
+    <div class="quick-view">
+      <a href="/product/<%= product.slug %>"><button>Quick View</button></a>
+    </div>
+  </div>
+  <div class="card-body">
+    <a href="/product/<%= product.slug %>"><div class="name"><%= product.name %></div></a>
+    <div class="meta">
+      <% if (product.sizes && product.sizes.length) { %>
+        <span class="chip"><%= product.sizes.slice(0,2).join(' / ') %></span>
+      <% } %>
+      <% if (product.colors && product.colors.length) { %>
+        <span class="chip"><%= product.colors.length %> colours</span>
+      <% } %>
+    </div>
+    <div class="card-actions">
+      <a href="/product/<%= product.slug %>" class="btn btn-sm">View Product</a>
+      <button class="btn btn-sm add-cart-btn" data-id="<%= product.id %>" data-size="<%= (product.sizes||[])[0]||'' %>" data-color="<%= (product.colors||[])[0]||'' %>">Add to Cart</button>
+    </div>
+  </div>
+</article>

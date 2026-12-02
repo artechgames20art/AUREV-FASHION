@@ -1,0 +1,114 @@
+<section class="checkout-layout diagonal-bg">
+  <div>
+    <div class="section-eyebrow gold">CHECKOUT</div>
+    <h1 class="section-title gold-gradient" style="margin-bottom:40px">Complete Your Order</h1>
+
+    <% if (errors.cart) { %><div class="payment-instructions" style="color:#e05656;border-color:#e05656"><%= errors.cart %></div><% } %>
+
+    <form method="POST" action="/checkout" id="checkoutForm">
+      <div class="form-card">
+        <h3><span class="num gold">01</span> Customer Information</h3>
+        <div class="form-grid">
+          <div class="form-field full">
+            <label>Full Name *</label>
+            <input type="text" name="customer_name" value="<%= values.customer_name||'' %>" class="<%= errors.customer_name?'invalid':'' %>" />
+            <% if (errors.customer_name) { %><span class="err"><%= errors.customer_name %></span><% } %>
+          </div>
+          <div class="form-field">
+            <label>Mobile Number *</label>
+            <input type="tel" name="mobile" value="<%= values.mobile||'' %>" class="<%= errors.mobile?'invalid':'' %>" />
+            <% if (errors.mobile) { %><span class="err"><%= errors.mobile %></span><% } %>
+          </div>
+          <div class="form-field">
+            <label>WhatsApp Number</label>
+            <input type="tel" name="whatsapp" value="<%= values.whatsapp||'' %>" />
+          </div>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h3><span class="num gold">02</span> Delivery Information</h3>
+        <div class="form-grid">
+          <div class="form-field full">
+            <label>Complete Delivery Address *</label>
+            <textarea name="address" rows="2" class="<%= errors.address?'invalid':'' %>"><%= values.address||'' %></textarea>
+            <% if (errors.address) { %><span class="err"><%= errors.address %></span><% } %>
+          </div>
+          <div class="form-field">
+            <label>City *</label>
+            <input type="text" name="city" value="<%= values.city||'' %>" class="<%= errors.city?'invalid':'' %>" />
+            <% if (errors.city) { %><span class="err"><%= errors.city %></span><% } %>
+          </div>
+          <div class="form-field">
+            <label>Postal Code (optional)</label>
+            <input type="text" name="postal_code" value="<%= values.postal_code||'' %>" />
+          </div>
+          <div class="form-field full">
+            <label>Additional Delivery Instructions (optional)</label>
+            <textarea name="instructions" rows="2"><%= values.instructions||'' %></textarea>
+          </div>
+        </div>
+        <% if (deliveryNote) { %>
+          <div class="payment-instructions" style="margin-top:18px"><strong class="gold">Delivery:</strong> <%= deliveryNote %></div>
+        <% } %>
+      </div>
+
+      <div class="form-card">
+        <h3><span class="num gold">03</span> Payment Method</h3>
+        <label class="payment-option <%= values.payment_method==='cod'?'selected':'' %>">
+          <input type="radio" name="payment_method" value="cod" <%= values.payment_method==='cod'||!values.payment_method?'checked':'' %> />
+          <span class="pname">Cash on Delivery (COD)</span>
+        </label>
+        <div class="payment-instructions" id="codInstructions"><%= cod %></div>
+
+        <label class="payment-option <%= values.payment_method==='advance'?'selected':'' %>">
+          <input type="radio" name="payment_method" value="advance" <%= values.payment_method==='advance'?'checked':'' %> />
+          <span class="pname">Advance Payment</span>
+        </label>
+        <div class="payment-instructions" id="advanceInstructions" style="display:<%= values.payment_method==='advance'?'block':'none' %>">
+          <%= adv %>
+          <% if (advDetails) { %><br><strong class="gold">Details:</strong> <%= advDetails %><% } %>
+        </div>
+        <% if (errors.payment_method) { %><span class="err"><%= errors.payment_method %></span><% } %>
+      </div>
+
+      <button type="submit" class="btn btn-solid btn-block">CONFIRM ORDER</button>
+    </form>
+  </div>
+
+  <aside class="cart-summary">
+    <h3 class="gold-gradient">Order Review</h3>
+    <% if (cart.length === 0) { %>
+      <p style="color:var(--text-dim);font-size:14px">Your cart is empty. Add products before checking out.</p>
+      <a href="/shop" class="btn btn-solid btn-block" style="margin-top:20px">SHOP NOW</a>
+    <% } else { %>
+      <% cart.forEach(item => { %>
+        <div class="review-item">
+          <img src="/<%= item.image %>" alt="<%= item.name %>" />
+          <div>
+            <div class="ri-name"><%= item.name %></div>
+            <div class="ri-opts">
+              <% if (item.size) { %><span>Size: <%= item.size %></span> · <% } %>
+              <% if (item.color) { %><span>Colour: <%= item.color %></span> · <% } %>
+              Qty: <%= item.quantity %>
+            </div>
+          </div>
+          <span class="gold"><%= item.quantity %></span>
+        </div>
+      <% }) %>
+      <div class="summary-row" style="margin-top:16px"><span>Total Items</span><span class="v"><%= cart.reduce((n,i)=>n+i.quantity,0) %></span></div>
+      <a href="/cart" class="btn btn-block" style="margin-top:20px">EDIT CART</a>
+    <% } %>
+  </aside>
+</section>
+
+<script>
+  document.querySelectorAll('input[name="payment_method"]').forEach(r => {
+    r.addEventListener('change', function(){
+      document.querySelectorAll('.payment-option').forEach(o => o.classList.remove('selected'));
+      this.closest('.payment-option').classList.add('selected');
+      const adv = document.getElementById('advanceInstructions');
+      adv.style.display = this.value === 'advance' ? 'block' : 'none';
+    });
+  });
+</script>

@@ -1,0 +1,41 @@
+<h1>Manage Categories</h1>
+<% if (error) { %><div class="payment-instructions" style="color:#e05656;border-color:#e05656"><%= error %></div><% } %>
+
+<div class="admin-panel">
+  <h3 id="formTitle">Add Category</h3>
+  <form method="POST" action="/admin/categories/save" style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px">
+    <input type="hidden" name="slug" id="c_slug" />
+    <div class="form-field"><label>Name *</label><input type="text" name="name" id="c_name" required style="width:100%" /></div>
+    <div class="form-field"><label>Slug</label><input type="text" name="slug" id="c_slug2" style="width:100%" placeholder="auto" /></div>
+    <div class="form-field"><label>Sort Order</label><input type="number" name="sort_order" id="c_sort" style="width:100%" value="0" /></div>
+    <div class="form-field full"><label>Description</label><textarea name="description" rows="2" style="width:100%"></textarea></div>
+    <div class="form-field full" style="display:flex;gap:12px">
+      <button type="submit" class="btn btn-solid">SAVE CATEGORY</button>
+      <button type="button" class="btn" onclick="document.getElementById('c_slug').value='';document.getElementById('c_slug2').value='';document.getElementById('c_name').value=''">CLEAR</button>
+    </div>
+  </form>
+</div>
+
+<div class="admin-panel">
+  <h3>All Categories</h3>
+  <table class="admin-table">
+    <thead><tr><th>Name</th><th>Slug</th><th>Order</th><th></th></tr></thead>
+    <tbody>
+      <% categories.forEach(c => { %>
+        <tr>
+          <td><%= c.name %></td>
+          <td style="color:var(--text-dim)"><%= c.slug %></td>
+          <td><%= c.sort_order %></td>
+          <td>
+            <button class="btn btn-sm edit-cat" data-slug="<%= c.slug %>" data-name="<%= c.name %>" data-order="<%= c.sort_order %>" data-desc="<%= c.description||'' %>">Edit</button>
+            <form method="POST" action="/admin/categories/delete" style="display:inline">
+              <input type="hidden" name="slug" value="<%= c.slug %>" />
+              <button class="btn btn-sm" style="color:#e05656;border-color:#e05656" onclick="return confirm('Delete category?')">Delete</button>
+            </form>
+          </td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+</div>
+<script src="/js/admin.js"></script>

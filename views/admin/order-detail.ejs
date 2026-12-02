@@ -1,0 +1,49 @@
+<h1>Order <span class="gold"><%= order.order_id %></span></h1>
+<div style="margin-bottom:24px;display:flex;gap:12px;flex-wrap:wrap">
+  <span class="badge-status <%= order.status %>"><%= order.status %></span>
+  <a href="/admin/orders" class="btn btn-sm">← All Orders</a>
+</div>
+
+<div class="admin-panel">
+  <h3>Customer &amp; Delivery</h3>
+  <table class="admin-table">
+    <tr><th style="width:180px">Full Name</th><td><%= order.customer_name %></td></tr>
+    <tr><th>Mobile</th><td><%= order.mobile %></td></tr>
+    <tr><th>WhatsApp</th><td><%= order.whatsapp || '—' %></td></tr>
+    <tr><th>Address</th><td><%= order.address %></td></tr>
+    <tr><th>City</th><td><%= order.city %></td></tr>
+    <tr><th>Postal Code</th><td><%= order.postal_code || '—' %></td></tr>
+    <tr><th>Instructions</th><td><%= order.instructions || '—' %></td></tr>
+    <tr><th>Payment Method</th><td><%= order.payment_method %></td></tr>
+    <tr><th>Created</th><td><%= order.created_at %></td></tr>
+  </table>
+</div>
+
+<div class="admin-panel">
+  <h3>Products</h3>
+  <table class="admin-table">
+    <thead><tr><th>Product</th><th>Size</th><th>Colour</th><th>Qty</th></tr></thead>
+    <tbody>
+      <% order.items.forEach(it => { %>
+        <tr>
+          <td><%= it.name %></td>
+          <td><%= it.size || '—' %></td>
+          <td><%= it.color || '—' %></td>
+          <td><%= it.quantity %></td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+</div>
+
+<div class="admin-panel">
+  <h3>Update Status</h3>
+  <form method="POST" action="/admin/orders/<%= order.order_id %>/status" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+    <select name="status" style="padding:11px 16px;background:var(--black-1);border:1px solid var(--gold-line);color:var(--text)">
+      <% ['pending','confirmed','processing','dispatched','delivered','cancelled'].forEach(s => { %>
+        <option value="<%= s %>" <%= order.status===s?'selected':'' %>><%= s.charAt(0).toUpperCase()+s.slice(1) %></option>
+      <% }) %>
+    </select>
+    <button class="btn btn-solid">UPDATE STATUS</button>
+  </form>
+</div>
