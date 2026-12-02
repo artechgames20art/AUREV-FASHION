@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import ProductGrid from "@/components/ProductGrid";
 import Reveal from "@/components/Reveal";
 import { getProducts } from "@/lib/data";
@@ -67,9 +68,9 @@ export default async function SearchPage({
         <div className="panel-soft mt-10 p-14 text-center">
           <h2 className="font-display text-2xl font-black uppercase italic text-cream">No matches</h2>
           <p className="mt-3 text-sm text-muted">Try “jacket”, “hoodie” or browse the full rack.</p>
-          <a href="/collection/all" className="btn-gold mt-8">
+          <Link href="/collection/all" className="btn-gold mt-8">
             Browse All Fashion
-          </a>
+          </Link>
         </div>
       )}
     </div>
