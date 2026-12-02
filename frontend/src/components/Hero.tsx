@@ -160,7 +160,7 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* right — rotating jacket stage */}
+          {/* right — golden stage (no product photo) */}
           <div
             ref={stageRef}
             className="turntable relative mx-auto h-[380px] w-full max-w-[620px] select-none sm:h-[500px] lg:h-[600px]"
@@ -214,14 +214,8 @@ export default function Hero() {
             />
             <div className="pointer-events-none absolute bottom-6 left-1/2 h-10 w-[58%] -translate-x-1/2 rounded-[50%] border border-gold-300/40 bg-gradient-to-b from-gold-500/25 to-transparent" />
 
-            {/* the jacket */}
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/images/varsity-bomber.jpg"
-              alt="AUREV Varsity Royalty Bomber — black wool body with leather sleeves and gold rim light"
-              className="jacket-turn fade-mask absolute inset-0 m-auto h-[94%] w-auto max-w-none object-contain"
-              draggable={false}
-            />
+            {/* Product photo intentionally removed: the hero keeps only the
+                golden stage decoration, with no product image. */}
 
             {/* winter collection badge */}
             <div className="gold-ring absolute bottom-8 right-0 flex items-center gap-3 rounded-2xl bg-ink-900/75 px-4 py-3 backdrop-blur sm:right-2">
