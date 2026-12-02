@@ -1,0 +1,80 @@
+<section class="product-detail diagonal-bg">
+  <div class="product-detail-grid">
+    <div>
+      <div class="gallery-main">
+        <img src="/<%= product.image %>" alt="<%= product.name %>" id="mainImg" />
+      </div>
+      <div class="gallery-thumbs">
+        <% [product.image, product.image, product.image].forEach((img,i) => { %>
+          <img src="/<%= img %>" alt="<%= product.name %> thumbnail" class="<%= i===0?'active':'' %>" data-main="/<%= product.image %>" />
+        <% }) %>
+      </div>
+    </div>
+
+    <div class="pd-info">
+      <div class="pd-cat"><%= product.category %> · AUREV FASHION</div>
+      <h1 class="gold-gradient"><%= product.name %></h1>
+      <% if (product.description) { %>
+        <p class="pd-desc"><%= product.description %></p>
+      <% } else { %>
+        <p class="pd-desc">A signature piece from the AUREV FASHION collection. Premium craftsmanship and refined detailing, designed for those who demand the very best.</p>
+      <% } %>
+
+      <div class="pd-option" id="sizeOption">
+        <div class="opt-label"><span>SIZE</span><span class="sel-val" id="sizeVal">Not selected</span></div>
+        <div class="opt-row">
+          <% product.sizes.forEach(s => { %>
+            <button class="opt-btn" data-option="size" data-value="<%= s %>"><%= s %></button>
+          <% }) %>
+        </div>
+      </div>
+
+      <div class="pd-option" id="colorOption">
+        <div class="opt-label"><span>COLOUR</span><span class="sel-val" id="colorVal">Not selected</span></div>
+        <div class="opt-row">
+          <% product.colors.forEach(c => { %>
+            <button class="opt-color" data-option="color" data-value="<%= c %>">
+              <span class="swatch" style="background:<%= colorSwatch(c) %>"></span><%= c %>
+            </button>
+          <% }) %>
+        </div>
+      </div>
+
+      <div class="qty-row">
+        <span class="opt-label" style="margin:0">QUANTITY</span>
+        <div class="qty-control">
+          <button id="qtyDec">−</button>
+          <input type="text" id="qtyInput" value="1" readonly />
+          <button id="qtyInc">+</button>
+        </div>
+      </div>
+
+      <div class="pd-actions">
+        <button class="btn btn-solid" id="pdAddCart">ADD TO CART</button>
+        <a href="/checkout" class="btn" id="pdApply">APPLY FOR PURCHASE</a>
+      </div>
+
+      <a href="/shop/<%= product.category.toLowerCase().replace(/[^a-z]+/g,'-') %>" class="back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M19 12H5m6 7l-7-7 7 7"/></svg>
+        BACK TO COLLECTION
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head reveal">
+    <div class="section-eyebrow">RELATED PRODUCTS</div>
+    <h2 class="section-title gold-gradient">You May Also Like</h2>
+    <div class="section-rule"></div>
+  </div>
+  <div class="product-grid">
+    <% related.forEach(p => { %>
+      <%- include('../partials/product-card', { product: p }) %>
+    <% }) %>
+  </div>
+</section>
+
+<script>
+  window.PRODUCT_ID = "<%= product.id %>";
+</script>

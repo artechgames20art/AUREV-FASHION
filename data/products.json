@@ -1,0 +1,3890 @@
+[
+ {
+  "id": "hooded-sweatshirt-1",
+  "slug": "hooded-sweatshirt-1",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-1.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 12,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": true,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-2",
+  "slug": "hooded-sweatshirt-2",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-2.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 12,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-3",
+  "slug": "hooded-sweatshirt-3",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-3.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 13,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-4",
+  "slug": "hooded-sweatshirt-4",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-4.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 13,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-5",
+  "slug": "hooded-sweatshirt-5",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-5.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 14,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-6",
+  "slug": "hooded-sweatshirt-6",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-6.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 14,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-7",
+  "slug": "hooded-sweatshirt-7",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-7.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 15,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-8",
+  "slug": "hooded-sweatshirt-8",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-8.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 15,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-9",
+  "slug": "hooded-sweatshirt-9",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-9.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 16,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-10",
+  "slug": "hooded-sweatshirt-10",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-10.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 16,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": true,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-11",
+  "slug": "hooded-sweatshirt-11",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-11.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 17,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-12",
+  "slug": "hooded-sweatshirt-12",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-12.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 17,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-13",
+  "slug": "hooded-sweatshirt-13",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-13.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 18,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-14",
+  "slug": "hooded-sweatshirt-14",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-14.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 18,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-15",
+  "slug": "hooded-sweatshirt-15",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-15.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 19,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-16",
+  "slug": "hooded-sweatshirt-16",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-16.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 19,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-17",
+  "slug": "hooded-sweatshirt-17",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-17.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 20,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-18",
+  "slug": "hooded-sweatshirt-18",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-18.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 20,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-19",
+  "slug": "hooded-sweatshirt-19",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-19.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 21,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": true,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "hooded-sweatshirt-20",
+  "slug": "hooded-sweatshirt-20",
+  "name": "Hooded Sweatshirt",
+  "baseName": "Hooded Sweatshirt",
+  "category": "Hoodies",
+  "image": "data/images/hooded-sweatshirt-20.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 21,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-1",
+  "slug": "round-neck-hoodies-1",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-1.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 2,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": true,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-2",
+  "slug": "round-neck-hoodies-2",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-2.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 2,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-3",
+  "slug": "round-neck-hoodies-3",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-3.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 3,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-4",
+  "slug": "round-neck-hoodies-4",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-4.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 3,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-5",
+  "slug": "round-neck-hoodies-5",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-5.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 4,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-6",
+  "slug": "round-neck-hoodies-6",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-6.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 4,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-7",
+  "slug": "round-neck-hoodies-7",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-7.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 5,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-8",
+  "slug": "round-neck-hoodies-8",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-8.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 5,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": true,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-9",
+  "slug": "round-neck-hoodies-9",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-9.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 6,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-10",
+  "slug": "round-neck-hoodies-10",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-10.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 6,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-11",
+  "slug": "round-neck-hoodies-11",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-11.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 7,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-12",
+  "slug": "round-neck-hoodies-12",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-12.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 7,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-13",
+  "slug": "round-neck-hoodies-13",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-13.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 8,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-14",
+  "slug": "round-neck-hoodies-14",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-14.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 8,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-15",
+  "slug": "round-neck-hoodies-15",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-15.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 9,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-16",
+  "slug": "round-neck-hoodies-16",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-16.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 9,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-17",
+  "slug": "round-neck-hoodies-17",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-17.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 10,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": true,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-18",
+  "slug": "round-neck-hoodies-18",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-18.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 10,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-19",
+  "slug": "round-neck-hoodies-19",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-19.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 11,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "round-neck-hoodies-20",
+  "slug": "round-neck-hoodies-20",
+  "name": "Round Neck Hoodies",
+  "baseName": "Round Neck Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/round-neck-hoodies-20.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 11,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-1",
+  "slug": "zip-up-hoodies-1",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-1.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 22,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": true,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-2",
+  "slug": "zip-up-hoodies-2",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-2.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 22,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-3",
+  "slug": "zip-up-hoodies-3",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-3.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 23,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-4",
+  "slug": "zip-up-hoodies-4",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-4.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 23,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-5",
+  "slug": "zip-up-hoodies-5",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-5.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 24,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-6",
+  "slug": "zip-up-hoodies-6",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-6.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 24,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": true,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-7",
+  "slug": "zip-up-hoodies-7",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-7.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 25,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-8",
+  "slug": "zip-up-hoodies-8",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-8.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 25,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-9",
+  "slug": "zip-up-hoodies-9",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-9.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 26,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-10",
+  "slug": "zip-up-hoodies-10",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-10.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 26,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-11",
+  "slug": "zip-up-hoodies-11",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-11.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 27,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-12",
+  "slug": "zip-up-hoodies-12",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-12.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 27,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-13",
+  "slug": "zip-up-hoodies-13",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-13.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 28,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-14",
+  "slug": "zip-up-hoodies-14",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-14.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 28,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-15",
+  "slug": "zip-up-hoodies-15",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-15.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 29,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": true,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-16",
+  "slug": "zip-up-hoodies-16",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-16.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 29,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-17",
+  "slug": "zip-up-hoodies-17",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-17.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 30,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-18",
+  "slug": "zip-up-hoodies-18",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-18.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 30,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-19",
+  "slug": "zip-up-hoodies-19",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-19.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 31,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "zip-up-hoodies-20",
+  "slug": "zip-up-hoodies-20",
+  "name": "Zip-up Hoodies",
+  "baseName": "Zip-up Hoodies",
+  "category": "Hoodies",
+  "image": "data/images/zip-up-hoodies-20.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 31,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "sports-jacket-1",
+  "slug": "sports-jacket-1",
+  "name": "Sports Jacket",
+  "baseName": "Sports Jacket",
+  "category": "Jackets",
+  "image": "data/images/sports-jacket-1.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 10,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": true,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "sports-jacket-2",
+  "slug": "sports-jacket-2",
+  "name": "Sports Jacket",
+  "baseName": "Sports Jacket",
+  "category": "Jackets",
+  "image": "data/images/sports-jacket-2.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 10,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "sports-jacket-3",
+  "slug": "sports-jacket-3",
+  "name": "Sports Jacket",
+  "baseName": "Sports Jacket",
+  "category": "Jackets",
+  "image": "data/images/sports-jacket-3.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 11,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "sports-jacket-4",
+  "slug": "sports-jacket-4",
+  "name": "Sports Jacket",
+  "baseName": "Sports Jacket",
+  "category": "Jackets",
+  "image": "data/images/sports-jacket-4.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 11,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": true,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "sports-jacket-5",
+  "slug": "sports-jacket-5",
+  "name": "Sports Jacket",
+  "baseName": "Sports Jacket",
+  "category": "Jackets",
+  "image": "data/images/sports-jacket-5.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 12,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "sports-jacket-6",
+  "slug": "sports-jacket-6",
+  "name": "Sports Jacket",
+  "baseName": "Sports Jacket",
+  "category": "Jackets",
+  "image": "data/images/sports-jacket-6.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 12,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "sports-jacket-7",
+  "slug": "sports-jacket-7",
+  "name": "Sports Jacket",
+  "baseName": "Sports Jacket",
+  "category": "Jackets",
+  "image": "data/images/sports-jacket-7.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 13,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "sports-jacket-8",
+  "slug": "sports-jacket-8",
+  "name": "Sports Jacket",
+  "baseName": "Sports Jacket",
+  "category": "Jackets",
+  "image": "data/images/sports-jacket-8.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 13,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "sports-jacket-9",
+  "slug": "sports-jacket-9",
+  "name": "Sports Jacket",
+  "baseName": "Sports Jacket",
+  "category": "Jackets",
+  "image": "data/images/sports-jacket-9.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 14,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "sports-jacket-10",
+  "slug": "sports-jacket-10",
+  "name": "Sports Jacket",
+  "baseName": "Sports Jacket",
+  "category": "Jackets",
+  "image": "data/images/sports-jacket-10.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 14,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "sports-jacket-11",
+  "slug": "sports-jacket-11",
+  "name": "Sports Jacket",
+  "baseName": "Sports Jacket",
+  "category": "Jackets",
+  "image": "data/images/sports-jacket-11.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 15,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "sports-jacket-12",
+  "slug": "sports-jacket-12",
+  "name": "Sports Jacket",
+  "baseName": "Sports Jacket",
+  "category": "Jackets",
+  "image": "data/images/sports-jacket-12.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 15,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "sports-jacket-13",
+  "slug": "sports-jacket-13",
+  "name": "Sports Jacket",
+  "baseName": "Sports Jacket",
+  "category": "Jackets",
+  "image": "data/images/sports-jacket-13.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 16,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": true,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "sports-jacket-14",
+  "slug": "sports-jacket-14",
+  "name": "Sports Jacket",
+  "baseName": "Sports Jacket",
+  "category": "Jackets",
+  "image": "data/images/sports-jacket-14.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 16,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "sports-jacket-15",
+  "slug": "sports-jacket-15",
+  "name": "Sports Jacket",
+  "baseName": "Sports Jacket",
+  "category": "Jackets",
+  "image": "data/images/sports-jacket-15.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 17,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "sports-jacket-16",
+  "slug": "sports-jacket-16",
+  "name": "Sports Jacket",
+  "baseName": "Sports Jacket",
+  "category": "Jackets",
+  "image": "data/images/sports-jacket-16.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 17,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "technical-jacket-1",
+  "slug": "technical-jacket-1",
+  "name": "Technical Jacket",
+  "baseName": "Technical Jacket",
+  "category": "Jackets",
+  "image": "data/images/technical-jacket-1.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 18,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": true,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "technical-jacket-2",
+  "slug": "technical-jacket-2",
+  "name": "Technical Jacket",
+  "baseName": "Technical Jacket",
+  "category": "Jackets",
+  "image": "data/images/technical-jacket-2.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 18,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "technical-jacket-3",
+  "slug": "technical-jacket-3",
+  "name": "Technical Jacket",
+  "baseName": "Technical Jacket",
+  "category": "Jackets",
+  "image": "data/images/technical-jacket-3.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 19,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "technical-jacket-4",
+  "slug": "technical-jacket-4",
+  "name": "Technical Jacket",
+  "baseName": "Technical Jacket",
+  "category": "Jackets",
+  "image": "data/images/technical-jacket-4.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 19,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "technical-jacket-5",
+  "slug": "technical-jacket-5",
+  "name": "Technical Jacket",
+  "baseName": "Technical Jacket",
+  "category": "Jackets",
+  "image": "data/images/technical-jacket-5.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 20,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "technical-jacket-6",
+  "slug": "technical-jacket-6",
+  "name": "Technical Jacket",
+  "baseName": "Technical Jacket",
+  "category": "Jackets",
+  "image": "data/images/technical-jacket-6.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 20,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": true,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "technical-jacket-7",
+  "slug": "technical-jacket-7",
+  "name": "Technical Jacket",
+  "baseName": "Technical Jacket",
+  "category": "Jackets",
+  "image": "data/images/technical-jacket-7.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 21,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "technical-jacket-8",
+  "slug": "technical-jacket-8",
+  "name": "Technical Jacket",
+  "baseName": "Technical Jacket",
+  "category": "Jackets",
+  "image": "data/images/technical-jacket-8.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 21,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "technical-jacket-9",
+  "slug": "technical-jacket-9",
+  "name": "Technical Jacket",
+  "baseName": "Technical Jacket",
+  "category": "Jackets",
+  "image": "data/images/technical-jacket-9.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 22,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "technical-jacket-10",
+  "slug": "technical-jacket-10",
+  "name": "Technical Jacket",
+  "baseName": "Technical Jacket",
+  "category": "Jackets",
+  "image": "data/images/technical-jacket-10.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 22,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "technical-jacket-11",
+  "slug": "technical-jacket-11",
+  "name": "Technical Jacket",
+  "baseName": "Technical Jacket",
+  "category": "Jackets",
+  "image": "data/images/technical-jacket-11.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 23,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "technical-jacket-12",
+  "slug": "technical-jacket-12",
+  "name": "Technical Jacket",
+  "baseName": "Technical Jacket",
+  "category": "Jackets",
+  "image": "data/images/technical-jacket-12.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 23,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "technical-jacket-13",
+  "slug": "technical-jacket-13",
+  "name": "Technical Jacket",
+  "baseName": "Technical Jacket",
+  "category": "Jackets",
+  "image": "data/images/technical-jacket-13.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 24,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "technical-jacket-14",
+  "slug": "technical-jacket-14",
+  "name": "Technical Jacket",
+  "baseName": "Technical Jacket",
+  "category": "Jackets",
+  "image": "data/images/technical-jacket-14.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 24,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "technical-jacket-15",
+  "slug": "technical-jacket-15",
+  "name": "Technical Jacket",
+  "baseName": "Technical Jacket",
+  "category": "Jackets",
+  "image": "data/images/technical-jacket-15.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 25,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "technical-jacket-16",
+  "slug": "technical-jacket-16",
+  "name": "Technical Jacket",
+  "baseName": "Technical Jacket",
+  "category": "Jackets",
+  "image": "data/images/technical-jacket-16.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 25,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-1",
+  "slug": "trendy-sweatshirt-1",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-1.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 32,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": true,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-2",
+  "slug": "trendy-sweatshirt-2",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-2.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 32,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-3",
+  "slug": "trendy-sweatshirt-3",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-3.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 33,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-4",
+  "slug": "trendy-sweatshirt-4",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-4.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 33,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-5",
+  "slug": "trendy-sweatshirt-5",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-5.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 34,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-6",
+  "slug": "trendy-sweatshirt-6",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-6.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 34,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-7",
+  "slug": "trendy-sweatshirt-7",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-7.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 35,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-8",
+  "slug": "trendy-sweatshirt-8",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-8.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 35,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-9",
+  "slug": "trendy-sweatshirt-9",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-9.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 36,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-10",
+  "slug": "trendy-sweatshirt-10",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-10.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 36,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-11",
+  "slug": "trendy-sweatshirt-11",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-11.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 37,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-12",
+  "slug": "trendy-sweatshirt-12",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-12.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 37,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-13",
+  "slug": "trendy-sweatshirt-13",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-13.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 38,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-14",
+  "slug": "trendy-sweatshirt-14",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-14.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 38,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-15",
+  "slug": "trendy-sweatshirt-15",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-15.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 39,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-16",
+  "slug": "trendy-sweatshirt-16",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-16.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 39,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-17",
+  "slug": "trendy-sweatshirt-17",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-17.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 40,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-18",
+  "slug": "trendy-sweatshirt-18",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-18.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 40,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-19",
+  "slug": "trendy-sweatshirt-19",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-19.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 41,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "trendy-sweatshirt-20",
+  "slug": "trendy-sweatshirt-20",
+  "name": "Trendy Sweatshirt",
+  "baseName": "Trendy Sweatshirt",
+  "category": "Sweatshirts",
+  "image": "data/images/trendy-sweatshirt-20.jpg",
+  "catalog": "Hoodies & Sweatshirt Catalog",
+  "page": 41,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "baseball-jacket-1",
+  "slug": "baseball-jacket-1",
+  "name": "Baseball Jacket",
+  "baseName": "Baseball Jacket",
+  "category": "Varsity Jackets",
+  "image": "data/images/baseball-jacket-1.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 2,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": true,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "baseball-jacket-2",
+  "slug": "baseball-jacket-2",
+  "name": "Baseball Jacket",
+  "baseName": "Baseball Jacket",
+  "category": "Varsity Jackets",
+  "image": "data/images/baseball-jacket-2.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 2,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "baseball-jacket-3",
+  "slug": "baseball-jacket-3",
+  "name": "Baseball Jacket",
+  "baseName": "Baseball Jacket",
+  "category": "Varsity Jackets",
+  "image": "data/images/baseball-jacket-3.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 3,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "baseball-jacket-4",
+  "slug": "baseball-jacket-4",
+  "name": "Baseball Jacket",
+  "baseName": "Baseball Jacket",
+  "category": "Varsity Jackets",
+  "image": "data/images/baseball-jacket-4.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 3,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "baseball-jacket-5",
+  "slug": "baseball-jacket-5",
+  "name": "Baseball Jacket",
+  "baseName": "Baseball Jacket",
+  "category": "Varsity Jackets",
+  "image": "data/images/baseball-jacket-5.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 4,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "baseball-jacket-6",
+  "slug": "baseball-jacket-6",
+  "name": "Baseball Jacket",
+  "baseName": "Baseball Jacket",
+  "category": "Varsity Jackets",
+  "image": "data/images/baseball-jacket-6.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 4,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "baseball-jacket-7",
+  "slug": "baseball-jacket-7",
+  "name": "Baseball Jacket",
+  "baseName": "Baseball Jacket",
+  "category": "Varsity Jackets",
+  "image": "data/images/baseball-jacket-7.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 5,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "baseball-jacket-8",
+  "slug": "baseball-jacket-8",
+  "name": "Baseball Jacket",
+  "baseName": "Baseball Jacket",
+  "category": "Varsity Jackets",
+  "image": "data/images/baseball-jacket-8.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 5,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "baseball-jacket-9",
+  "slug": "baseball-jacket-9",
+  "name": "Baseball Jacket",
+  "baseName": "Baseball Jacket",
+  "category": "Varsity Jackets",
+  "image": "data/images/baseball-jacket-9.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 6,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "baseball-jacket-10",
+  "slug": "baseball-jacket-10",
+  "name": "Baseball Jacket",
+  "baseName": "Baseball Jacket",
+  "category": "Varsity Jackets",
+  "image": "data/images/baseball-jacket-10.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 6,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "baseball-jacket-11",
+  "slug": "baseball-jacket-11",
+  "name": "Baseball Jacket",
+  "baseName": "Baseball Jacket",
+  "category": "Varsity Jackets",
+  "image": "data/images/baseball-jacket-11.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 7,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "baseball-jacket-12",
+  "slug": "baseball-jacket-12",
+  "name": "Baseball Jacket",
+  "baseName": "Baseball Jacket",
+  "category": "Varsity Jackets",
+  "image": "data/images/baseball-jacket-12.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 7,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "baseball-jacket-13",
+  "slug": "baseball-jacket-13",
+  "name": "Baseball Jacket",
+  "baseName": "Baseball Jacket",
+  "category": "Varsity Jackets",
+  "image": "data/images/baseball-jacket-13.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 8,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "baseball-jacket-14",
+  "slug": "baseball-jacket-14",
+  "name": "Baseball Jacket",
+  "baseName": "Baseball Jacket",
+  "category": "Varsity Jackets",
+  "image": "data/images/baseball-jacket-14.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 8,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "baseball-jacket-15",
+  "slug": "baseball-jacket-15",
+  "name": "Baseball Jacket",
+  "baseName": "Baseball Jacket",
+  "category": "Varsity Jackets",
+  "image": "data/images/baseball-jacket-15.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 9,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "baseball-jacket-16",
+  "slug": "baseball-jacket-16",
+  "name": "Baseball Jacket",
+  "baseName": "Baseball Jacket",
+  "category": "Varsity Jackets",
+  "image": "data/images/baseball-jacket-16.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 9,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "windbreaker-jacket-1",
+  "slug": "windbreaker-jacket-1",
+  "name": "Windbreaker Jacket",
+  "baseName": "Windbreaker Jacket",
+  "category": "Windbreaker Jackets",
+  "image": "data/images/windbreaker-jacket-1.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 26,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": true,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "windbreaker-jacket-2",
+  "slug": "windbreaker-jacket-2",
+  "name": "Windbreaker Jacket",
+  "baseName": "Windbreaker Jacket",
+  "category": "Windbreaker Jackets",
+  "image": "data/images/windbreaker-jacket-2.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 26,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "windbreaker-jacket-3",
+  "slug": "windbreaker-jacket-3",
+  "name": "Windbreaker Jacket",
+  "baseName": "Windbreaker Jacket",
+  "category": "Windbreaker Jackets",
+  "image": "data/images/windbreaker-jacket-3.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 27,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "windbreaker-jacket-4",
+  "slug": "windbreaker-jacket-4",
+  "name": "Windbreaker Jacket",
+  "baseName": "Windbreaker Jacket",
+  "category": "Windbreaker Jackets",
+  "image": "data/images/windbreaker-jacket-4.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 27,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "windbreaker-jacket-5",
+  "slug": "windbreaker-jacket-5",
+  "name": "Windbreaker Jacket",
+  "baseName": "Windbreaker Jacket",
+  "category": "Windbreaker Jackets",
+  "image": "data/images/windbreaker-jacket-5.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 28,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "windbreaker-jacket-6",
+  "slug": "windbreaker-jacket-6",
+  "name": "Windbreaker Jacket",
+  "baseName": "Windbreaker Jacket",
+  "category": "Windbreaker Jackets",
+  "image": "data/images/windbreaker-jacket-6.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 28,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "windbreaker-jacket-7",
+  "slug": "windbreaker-jacket-7",
+  "name": "Windbreaker Jacket",
+  "baseName": "Windbreaker Jacket",
+  "category": "Windbreaker Jackets",
+  "image": "data/images/windbreaker-jacket-7.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 29,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "windbreaker-jacket-8",
+  "slug": "windbreaker-jacket-8",
+  "name": "Windbreaker Jacket",
+  "baseName": "Windbreaker Jacket",
+  "category": "Windbreaker Jackets",
+  "image": "data/images/windbreaker-jacket-8.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 29,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "windbreaker-jacket-9",
+  "slug": "windbreaker-jacket-9",
+  "name": "Windbreaker Jacket",
+  "baseName": "Windbreaker Jacket",
+  "category": "Windbreaker Jackets",
+  "image": "data/images/windbreaker-jacket-9.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 30,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "windbreaker-jacket-10",
+  "slug": "windbreaker-jacket-10",
+  "name": "Windbreaker Jacket",
+  "baseName": "Windbreaker Jacket",
+  "category": "Windbreaker Jackets",
+  "image": "data/images/windbreaker-jacket-10.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 30,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "windbreaker-jacket-11",
+  "slug": "windbreaker-jacket-11",
+  "name": "Windbreaker Jacket",
+  "baseName": "Windbreaker Jacket",
+  "category": "Windbreaker Jackets",
+  "image": "data/images/windbreaker-jacket-11.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 31,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "windbreaker-jacket-12",
+  "slug": "windbreaker-jacket-12",
+  "name": "Windbreaker Jacket",
+  "baseName": "Windbreaker Jacket",
+  "category": "Windbreaker Jackets",
+  "image": "data/images/windbreaker-jacket-12.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 31,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "windbreaker-jacket-13",
+  "slug": "windbreaker-jacket-13",
+  "name": "Windbreaker Jacket",
+  "baseName": "Windbreaker Jacket",
+  "category": "Windbreaker Jackets",
+  "image": "data/images/windbreaker-jacket-13.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 32,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "windbreaker-jacket-14",
+  "slug": "windbreaker-jacket-14",
+  "name": "Windbreaker Jacket",
+  "baseName": "Windbreaker Jacket",
+  "category": "Windbreaker Jackets",
+  "image": "data/images/windbreaker-jacket-14.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 32,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "windbreaker-jacket-15",
+  "slug": "windbreaker-jacket-15",
+  "name": "Windbreaker Jacket",
+  "baseName": "Windbreaker Jacket",
+  "category": "Windbreaker Jackets",
+  "image": "data/images/windbreaker-jacket-15.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 33,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ },
+ {
+  "id": "windbreaker-jacket-16",
+  "slug": "windbreaker-jacket-16",
+  "name": "Windbreaker Jacket",
+  "baseName": "Windbreaker Jacket",
+  "category": "Windbreaker Jackets",
+  "image": "data/images/windbreaker-jacket-16.jpg",
+  "catalog": "Jacket Catalog",
+  "page": 33,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "colors": [
+   "Black",
+   "Navy",
+   "Grey",
+   "Cream"
+  ],
+  "availability": "available",
+  "featured": false,
+  "description": "",
+  "price": null
+ }
+]

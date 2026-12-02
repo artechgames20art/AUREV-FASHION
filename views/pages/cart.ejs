@@ -1,0 +1,53 @@
+<section class="cart-layout diagonal-bg">
+  <div>
+    <div class="section-eyebrow gold">SHOPPING CART</div>
+    <h1 class="section-title gold-gradient" style="margin-bottom:40px"><%= cart.length %> Item<%= cart.length===1?'':'s' %> in Cart</h1>
+
+    <% if (cart.length === 0) { %>
+      <div class="admin-panel" style="text-align:center">
+        <h3 class="gold-gradient">Your cart is empty</h3>
+        <p style="color:var(--text-dim);margin:14px 0 26px">Discover the AUREV FASHION collection and find your next statement piece.</p>
+        <a href="/shop" class="btn btn-solid">START SHOPPING</a>
+      </div>
+    <% } else { %>
+      <div class="cart-items">
+        <% cart.forEach((item, i) => { %>
+          <div class="cart-item" data-id="<%= item.id %>" data-size="<%= item.size %>" data-color="<%= item.color %>">
+            <img src="/<%= item.image %>" alt="<%= item.name %>" />
+            <div>
+              <div class="ci-name"><%= item.name %></div>
+              <div class="ci-opts">
+                <% if (item.size) { %><span>Size: <%= item.size %></span><% } %>
+                <% if (item.color) { %><span>Colour: <%= item.color %></span><% } %>
+                <span>Category: <%= item.category %></span>
+              </div>
+              <div class="ci-controls">
+                <div class="qty-control" style="border-color:var(--gold-line)">
+                  <button class="ci-dec">−</button>
+                  <input type="text" class="ci-qty" value="<%= item.quantity %>" readonly />
+                  <button class="ci-inc">+</button>
+                </div>
+                <button class="remove-btn" data-id="<%= item.id %>" data-size="<%= item.size %>" data-color="<%= item.color %>">REMOVE</button>
+              </div>
+            </div>
+          </div>
+        <% }) %>
+      </div>
+      <div style="margin-top:30px">
+        <a href="/shop" class="btn">CONTINUE SHOPPING</a>
+      </div>
+    <% } %>
+  </div>
+
+  <% if (cart.length > 0) { %>
+    <aside class="cart-summary">
+      <h3 class="gold-gradient">Order Summary</h3>
+      <div class="summary-row"><span>Total Items</span><span class="v"><%= cart.reduce((n,i)=>n+i.quantity,0) %></span></div>
+      <div class="summary-row"><span>Product Count</span><span class="v"><%= cart.length %></span></div>
+      <div class="summary-row"><span>Price</span><span class="v gold">Configured by store</span></div>
+      <div class="summary-row" style="border:none"><span>Total</span><span class="v gold">Pending</span></div>
+      <a href="/checkout" class="btn btn-solid btn-block" style="margin-top:24px">PROCEED TO CHECKOUT</a>
+      <button class="btn btn-block" style="margin-top:12px" id="clearCart">CLEAR CART</button>
+    </aside>
+  <% } %>
+</section>

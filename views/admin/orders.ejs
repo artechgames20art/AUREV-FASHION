@@ -1,0 +1,26 @@
+<h1>Orders <span style="color:var(--text-mute);font-size:14px;font-family:var(--font-sans)">(<%= orders.length %> total)</span></h1>
+<% if (flash) { %><div class="payment-instructions" style="margin-bottom:20px"><%= flash %></div><% } %>
+
+<div class="admin-panel">
+  <% if (orders.length === 0) { %>
+    <p style="color:var(--text-dim)">No orders yet.</p>
+  <% } else { %>
+    <table class="admin-table">
+      <thead><tr><th>Order ID</th><th>Customer</th><th>Mobile</th><th>City</th><th>Items</th><th>Date</th><th>Status</th><th></th></tr></thead>
+      <tbody>
+        <% orders.forEach(o => { %>
+          <tr>
+            <td class="gold"><%= o.order_id %></td>
+            <td><%= o.customer_name %></td>
+            <td><%= o.mobile %></td>
+            <td><%= o.city %></td>
+            <td><%= o.items.length %></td>
+            <td style="font-size:12px;color:var(--text-dim)"><%= o.created_at %></td>
+            <td><span class="badge-status <%= o.status %>"><%= o.status %></span></td>
+            <td><a href="/admin/orders/<%= o.order_id %>" class="btn btn-sm">View</a></td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  <% } %>
+</div>

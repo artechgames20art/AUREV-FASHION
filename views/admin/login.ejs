@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= title %></title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="diagonal-bg" style="display:grid;place-items:center;min-height:100vh">
+  <div class="receipt" style="max-width:420px;padding:44px">
+    <div style="text-align:center;margin-bottom:28px">
+      <div class="brand-mark" style="margin:0 auto 16px;width:54px;height:54px;font-size:26px">A</div>
+      <div class="brand-name gold-gradient" style="font-size:22px">AUREV FASHION</div>
+      <div style="color:var(--text-dim);font-size:12px;letter-spacing:3px;margin-top:6px">ADMIN LOGIN</div>
+    </div>
+    <% if (error) { %><div class="payment-instructions" style="color:#e05656;border-color:#e05656;margin-bottom:16px"><%= error %></div><% } %>
+    <form method="POST" action="/admin/login" style="display:flex;flex-direction:column;gap:16px">
+      <div class="form-field">
+        <label>Username</label>
+        <input type="text" name="username" required style="width:100%" />
+      </div>
+      <div class="form-field">
+        <label>Password</label>
+        <input type="password" name="password" required style="width:100%" />
+      </div>
+      <button type="submit" class="btn btn-solid btn-block" style="margin-top:8px">SIGN IN</button>
+    </form>
+    <a href="/" style="display:block;text-align:center;margin-top:20px;color:var(--text-dim);font-size:12px;letter-spacing:2px">← Back to Store</a>
+  </div>
+</body>
+</html>

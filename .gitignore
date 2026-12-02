@@ -1,0 +1,9 @@
+node_modules/
+data/aurev.db
+data/aurev.db-*
+public/uploads/*
+!public/uploads/.gitkeep
+.env
+*.log
+.DS_Store
+__pycache__/

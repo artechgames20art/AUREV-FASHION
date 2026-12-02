@@ -1,0 +1,22 @@
+{
+  "name": "aurev-fashion",
+  "version": "1.0.0",
+  "description": "AUREV FASHION — Premium luxury e-commerce website",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artechgames20art/AUREV-FASHION.git"
+  },
+  "keywords": ["fashion", "ecommerce", "luxury"],
+  "author": "AUREV FASHION",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "express-ejs-layouts": "^2.5.1"
+  }
+}
